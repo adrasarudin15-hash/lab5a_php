@@ -2,11 +2,11 @@
 
 ## Student Information
 
-- **Name:** Muhammad Muqry Haqimy Bin Mohd Azli
-- **Matric Number:** CI250118
+- **Name:** Siti Noradratulamira Binti Sarudin
+- **Matric Number:** CI250143
 - **Course:** Bachelor of Computer Science
 - **Year of Study:** Year 2
-- **Subject:** BIC21203 – Web Development
+- **Subject:** BIC 21203 – Web Development
 - **Lab:** Lab 5a – Server-Side Scripting (PHP)
 
 ---
